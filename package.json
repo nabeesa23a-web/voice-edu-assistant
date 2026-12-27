@@ -1,0 +1,30 @@
+{
+  "name": "voice-edu-app",
+  "version": "1.0.0",
+  "description": "Voice Enabled Learning Assistant for Visually Impaired Students",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder build --win"
+  },
+  "devDependencies": {
+    "electron": "^34.5.8",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.voiceedu.app",
+    "productName": "Voice Edu Assistant",
+    "win": {
+      "target": "nsis"
+    },
+    "extraResources": [
+      {
+        "from": "python",
+        "to": "python"
+      }
+    ],
+    "asar": false
+  }
+    }
+  
+
