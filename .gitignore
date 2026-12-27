@@ -221,3 +221,54 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Node.js
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Build files
+dist/
+build/
+
+# Environment files
+.env
+
+# Installer files
+*.exe
+*.blockmap
+# Node.js
+node_modules/
+
+# Environment
+.env
+
+# Build files
+dist/
+build/
+
+# Installer files
+*.exe
+*.blockmap
+# Node.js dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+
+# Build output
+dist/
+build/
+
+# Installer files
+*.exe
+*.blockmap
+
+# Python virtual environments
+venv/
+.venv/
